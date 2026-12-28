@@ -1,0 +1,12 @@
+{"id":"e01","ts":"2026-12-28T10:00:00Z","source":"ngfw","src_ip":"203.0.113.50","dst_ip":"192.0.2.10","dst_port":21,"action":"deny","reason":"no-rule"}
+{"id":"e02","ts":"2026-12-28T10:00:02Z","source":"ngfw","src_ip":"203.0.113.50","dst_ip":"192.0.2.10","dst_port":22,"action":"deny","reason":"no-rule"}
+{"id":"e03","ts":"2026-12-28T10:00:04Z","source":"ngfw","src_ip":"203.0.113.50","dst_ip":"192.0.2.10","dst_port":23,"action":"deny","reason":"no-rule"}
+{"id":"e04","ts":"2026-12-28T10:00:06Z","source":"ngfw","src_ip":"203.0.113.50","dst_ip":"192.0.2.10","dst_port":3389,"action":"deny","reason":"no-rule"}
+{"id":"e05","ts":"2026-12-28T10:00:08Z","source":"ngfw","src_ip":"203.0.113.50","dst_ip":"192.0.2.10","dst_port":8080,"action":"deny","reason":"no-rule"}
+{"id":"e06","ts":"2026-12-28T10:01:00Z","source":"ngfw","src_ip":"198.51.100.20","dst_ip":"192.0.2.20","dst_port":4444,"action":"allow","reason":"legacy-rule"}
+{"id":"e07","ts":"2026-12-28T10:02:00Z","source":"ngfw","src_ip":"198.51.100.21","dst_ip":"192.0.2.20","dst_port":443,"action":"allow","reason":"web"}
+{"id":"e08","ts":"2026-12-28T10:02:05Z","source":"ngfw","src_ip":"198.51.100.22","dst_ip":"192.0.2.20","dst_port":80,"action":"allow","reason":"web"}
+{"id":"e09","ts":"2026-12-28T10:02:10Z","source":"ngfw","src_ip":"198.51.100.23","dst_ip":"192.0.2.30","dst_port":53,"action":"allow","reason":"dns"}
+{"id":"e10","ts":"2026-12-28T10:03:00Z","source":"ngfw","src_ip":"198.51.100.24","dst_ip":"192.0.2.20","dst_port":443,"action":"allow","reason":"web"}
+{"id":"e11","ts":"2026-12-28T10:03:30Z","source":"ngfw","src_ip":"203.0.113.60","dst_ip":"192.0.2.40","dst_port":25,"action":"deny","reason":"no-rule"}
+{"id":"e12","ts":"2026-12-28T10:04:00Z","source":"ngfw","src_ip":"198.51.100.25","dst_ip":"192.0.2.20","dst_port":8443,"action":"allow","reason":"legacy-rule"}

@@ -1,0 +1,5 @@
+[
+  {"key": "svc-https", "name": "https", "protocol": "tcp", "source_ports": [], "destination_ports": ["443"]},
+  {"key": "svc-http",  "name": "http",  "protocol": "tcp", "source_ports": [], "destination_ports": ["80"]},
+  {"key": "svc-dns",   "name": "dns",   "protocol": "udp", "source_ports": [], "destination_ports": ["53"]}
+]

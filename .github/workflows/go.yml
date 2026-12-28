@@ -1,0 +1,18 @@
+name: go
+on: [push, pull_request]
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+      - run: go build ./...
+      - run: go vet ./...
+      - run: go test ./... -count=1
+      - name: race detector (Linux provides a C compiler)
+        run: |
+          CGO_ENABLED=1 go test ./internal/evtstream -count=1 -race
+          CGO_ENABLED=1 go test ./internal/agent -count=1 -race
+          CGO_ENABLED=1 go test ./internal/ideco -count=1 -race

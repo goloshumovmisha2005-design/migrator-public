@@ -1,0 +1,48 @@
+# Артефакты сборки
+bin/
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Рабочий вывод и входящие: планы, журналы, сырые выгрузки
+output/
+inbox/
+inbox_raw/
+*.tmp
+
+# Реальные выгрузки и конфиденциальное — только здесь
+private/
+secrets/
+*.real.xml
+*.real.json
+
+# Секреты и локальные настройки
+.env
+.env.*
+*.local.json
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Воспроизводимая и объёмная синтетика
+testdata/generated/
+testdata/generated-big/
+testdata/g1/
+testdata/g2/
+testdata/events/
+testdata/synth/
+*.manifest.json
+
+# Служебное
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+coverage.out
+sanitized/
+# Rabochiy katalog obezlichivaniya
+sanitized/
